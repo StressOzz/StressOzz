@@ -1,7 +1,8 @@
 ![](https://komarev.com/ghpvc/?username=StressOzz&style=for-the-badge&color=red&label=Просмотры+профиля)
 
 
-<a href="https://t.me/StressOzz_Manager"><img src="https://img.shields.io/badge/Community-Telegram-2CA5E0?style=for-the-badge&logo=telegram"></a>
+[![StressKVN](https://img.shields.io/badge/StressKVN-VPN_/_обход_белых_списков-3C3489?style=for-the-badge)](https://stresskvn.lol/)
+[![Telegram](https://img.shields.io/badge/Telegram-сообщество-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/stressozz_manager)
 
 
 ![GitHub User's stars](https://img.shields.io/github/stars/stressozz?style=flat-square&label=All%20stars)
